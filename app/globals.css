@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --background: #eef7f1;
+  --foreground: #0d1f1a;
+  --panel: rgba(255, 255, 255, 0.74);
+  --panel-strong: rgba(255, 255, 255, 0.92);
+  --line: rgba(13, 31, 26, 0.12);
+  --accent: #1d6b57;
+  --accent-strong: #0f3b30;
+  --accent-soft: #dff2e9;
+  --muted: #567268;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-space-grotesk);
+  --font-mono: var(--font-ibm-plex-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  height: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--background);
+  color: var(--foreground);
+  background-image:
+    radial-gradient(circle at top left, rgba(53, 150, 120, 0.2), transparent 28%),
+    radial-gradient(circle at top right, rgba(66, 133, 244, 0.15), transparent 24%),
+    linear-gradient(180deg, #f3fbf6 0%, #eaf3ff 100%);
+  font-family: var(--font-space-grotesk), "Segoe UI", sans-serif;
+}
+
+::selection {
+  background: rgba(53, 150, 120, 0.2);
+  color: var(--foreground);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 59, 48, 0.18);
+  border-radius: 999px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
